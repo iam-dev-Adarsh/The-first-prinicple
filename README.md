@@ -51,7 +51,38 @@ The emphasis is on understanding, not just producing a prediction.
 
 ## Project status
 
-This repository is at the beginning of the journey. Implementations and explanations will be added incrementally, with the aim of making each step understandable and reproducible.
+**12 models implemented and run.** Each folder carries a derivation (`CONCEPT.md`), a dependency-light implementation (`main.py`) and a captured run (`OUTPUT.md`), plus a decision-region plot where it helps.
+
+| # | Model | Area | Folder |
+| :-: | --- | --- | --- |
+| 0 | Q-Learning | Reinforcement learning | [0.Q_Learning](0.Q_Learning) |
+| 1 | Gradient Descent | Optimisation | [1.Gradient_Descent](1.Gradient_Descent) |
+| 2 | Linear Regression | Supervised | [2.Linear_Regression](2.Linear_Regression) |
+| 3 | Logistic Regression | Supervised · classification | [3.Logistic_Regression](3.Logistic_Regression) |
+| 4 | Softmax Regression | Supervised · multiclass | [4.Softmax_Regression](4.Softmax_Regression) |
+| 5 | K-Nearest Neighbors | Supervised | [5.K_Nearest_NeighborsSL](5.K_Nearest_NeighborsSL) |
+| 6 | Decision Trees | Supervised · trees | [6.Decision_TreesSL](6.Decision_TreesSL) |
+| 7 | Support Vector Machine | Supervised · margins | [7.Support_Vector_MachineSL](7.Support_Vector_MachineSL) |
+| 8 | XGBoost | Supervised · boosting | [8.XG_BoostSL](8.XG_BoostSL) |
+| 9 | Random Forest | Supervised · ensembles | [9.Random_ForestSL](9.Random_ForestSL) |
+| 10 | Naive Bayes | Supervised · probabilistic | [10.Naive_BayesSL](10.Naive_BayesSL) |
+| 11 | K-Means | Unsupervised · clustering | [11.K-Means_USL](11.K-Means_USL) |
+
+### Next on the path
+
+- [ ] Gaussian mixture models, PCA
+- [ ] Perceptron → multilayer network → backpropagation
+- [ ] Attention, then a small transformer
+- [ ] A generative model (VAE or diffusion)
+
+### Run any model
+
+```bash
+python 3.Logistic_Regression/main.py
+```
+
+Each script uses only NumPy (plus Matplotlib for plots) — no `sklearn.fit()` anywhere.
+
 
 ## Join the journey
 
